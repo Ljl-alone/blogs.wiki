@@ -8,7 +8,7 @@ Welcome to the blogs wiki!
     * [Effective C++ 读书笔记](https://github.com/Ljl-alone/blogs/wiki/Effective-C-Plus-Plus%E8%AF%BB%E4%B9%A6%E7%AC%94%E8%AE%B0)
 
   - Go
-    * [Go语言垃圾回收机制]()
+    * [Go语言垃圾回收机制](https://github.com/Ljl-alone/blogs/wiki/Go%E8%AF%AD%E8%A8%80%E5%9E%83%E5%9C%BE%E5%9B%9E%E6%94%B6%E6%9C%BA%E5%88%B6)
 
 * Tech Components
   - Redis
